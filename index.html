@@ -1,646 +1,647 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="بورتفوليو متخصصة في التعلم والتطوير، تصميم تجارب التعلم، التقنية التعليمية">
-<meta name="keywords" content="Learning and Development, Instructional Design, LXD, EdTech, eLearning">
-<link href="style.css" rel="stylesheet">
-<link rel="icon" type="icon" href="media/icon.ico">
-
-
-<title>Portfolio | Learning & Development Professional</title>
-
-
-
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="أماني المالكي — أصمم تجارب ومنتجات تعليمية رقمية تجمع بين التقنية والذكاء الاصطناعي.">
+  <meta name="keywords" content="تصميم تجارب التعلم, التقنية التعليمية, EdTech, الذكاء الاصطناعي, AI, eLXD, LXD">
+  <title>أماني المالكي | تصميم تجارب تعليمية رقمية</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link href="style.css" rel="stylesheet">
+  <link rel="icon" type="image/x-icon" href="media/icon.ico">
 </head>
 <body>
+  <a class="skip-link" href="#hero">تخطّي إلى المحتوى</a>
 
-<!-- ═══════════════════════════════════════════════
-     NAV
-═══════════════════════════════════════════════ -->
-<nav>
-  <div class="nav-logo" onclick="showView('main')" id="nav-logo">أماني المالكي </div>
-  <div class="nav-links">
-    <a href="#about" id="n-about" onclick="goSection('about')">عن</a>
-    <a href="#experience" id="n-exp" onclick="goSection('experience')">الخبرات</a>
-    <a href="#skills" id="n-skills" onclick="goSection('skills')">المهارات</a>
-    <a href="#projects" id="n-projects" onclick="goSection('projects')">المشاريع</a>
-    <a href="#gallery" id="n-gallery" onclick="goSection('gallery')">المعرض</a>
-    <a href="#certs" id="n-certs" onclick="goSection('certs')">الشهادات</a>
-  </div>
-  <div class="nav-ctrl">
-    <button class="ctrl-btn" id="lang-btn" onclick="toggleLang()">EN</button>
-    <button class="ctrl-btn" id="theme-btn" onclick="toggleTheme()">◐</button>
-  </div>
-</nav>
+  <header class="site-header">
+    <nav class="nav" aria-label="التنقل الرئيسي">
+      <a class="nav-logo" href="#hero" id="nav-logo">أماني المالكي</a>
 
-<!-- ═══════════════════════════════════════════════
-     MAIN VIEW
-═══════════════════════════════════════════════ -->
-<div class="view active" id="view-main">
-
-  <!-- HERO -->
-  <section id="hero">
-    <div class="hero-inner">
-      <h1 id="hero-h1">أصمّم حلول تعلم رقمية<br><em>ذات أثر حقيقي</em></h1>
-      <p class="hero-sub" id="hero-sub">أخصائي تقنية معلومات (IT) ومصمم تجارب تعلم رقمية (LXD), أعمل على إبتكار وبناء حلول تعليمية رقمية, توظف التكنولوجيا لتضمن مخرجات ذات أثر حقيقي وقابل للقياس.</p>
-      <div class="cta-row">
-        <a href="https://www.linkedin.com/in/iamaninet/" target="_blank" class="btn btn-dark"><span>🔗</span><span id="lbl-li">لينكد إن</span></a>
-        <a href="mailto:iamaninet@gmail.com" class="btn btn-ghost"><span>✉</span><span id="lbl-em">البريد الإلكتروني</span></a>
-        <a href="Amani_ALMalki_cv.pdf" target="_blank" class="btn btn-ghost" download="Amani_ALMalki_cv.pdf"><span>↓</span><span id="lbl-cv">تحميل السيرة الذاتية</span></a>
+      <div class="nav-links" id="nav-links">
+        <a href="#work" data-nav="work">أعمالي</a>
+        <a href="#about" data-nav="about">من أنا</a>
+        <a href="#services" data-nav="services">ماذا أقدم</a>
+        <a href="#contact" data-nav="contact">تواصل معي</a>
       </div>
-      <span class="scroll-ind" id="scroll-ind">↓ مرّر للأسفل</span>
-    </div>
-  </section>
-  <div class="divider"></div>
 
-  <!-- ABOUT -->
-  <section id="about" style="background:var(--bg2)">
-    <div class="container">
-      <div class="about-wrap fade">
-        <div>
-          <div class="avatar">👩‍💻</div>
-          <h2 id="about-h2">مهندسة حلول تعليمية رقمية</h2>
-          <p id="about-p1">أؤمن أن التكنولوجيا هي المحرك الأساسي لتطوير التعليم، وأن التعليم هو الوسيلة الأسمى لتوجيه التكنولوجيا.</p>
-    <p id="about-p2"> كمتخصص في تقنية معلومات (IT) ومصمم تجارب تعلم رقمية (LXD)، أعمل على هندسة حلول تعليمية رقمية تدمج بين الابتكار التقني وتصميم تجربة المتعلم؛ بهدف بناء بيئات تعليمية تفاعلية متكاملة تطبق معايير الجودة، لتضمن مخرجات تعليمية ذات أثر حقيقي وقابل للقياس.</p>
-        </div>
-        <div class="role-grid">
-          <div class="role-card"><div class="r-title" id="r1">ID</div><div class="r-sub" id="rs1">التصميم التعليمي</div></div>
-          <div class="role-card"><div class="r-title">LXD</div><div class="r-sub" id="rs2">مصممة تجارب التعلم</div></div>
-          <div class="role-card"><div class="r-title">EdTech</div><div class="r-sub" id="rs3">التقنية التعليمية</div></div>
-          <div class="role-card"><div class="r-title">QM</div><div class="r-sub" id="rs4">معايير الجودة</div></div>
-        </div>
+      <div class="nav-ctrl">
+        <span class="avail-chip" aria-label="متاحة للتعاون">
+          <span class="avail-dot" aria-hidden="true"></span>
+          متاحة للتعاون
+        </span>
+        <button class="ctrl-btn" id="theme-btn" type="button" aria-label="تبديل المظهر">◐</button>
+        <button class="ctrl-btn nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="فتح القائمة">القائمة</button>
       </div>
-    </div>
-  </section>
-  <div class="divider"></div>
+    </nav>
+  </header>
 
-  <div class="divider"></div>
-
-  <!-- EXPERIENCE -->
-  <section id="experience">
-    <div class="container">
-      <div class="sec-head fade">
-        <h2 id="exp-h">الخبرة المهنية</h2>
-        <p id="exp-sub">انقر على أي تجربة لعرض المهام</p>
-      </div>
-      <div class="exp-timeline fade" id="exp-timeline">
-
-        <!-- Job 1 -->
-        <div class="exp-item" onclick="toggleExp(this)">
-          <div class="exp-dot"></div>
-          <div class="exp-card">
-            <div class="exp-header">
-              <div class="exp-left">
-                <div class="exp-role" id="e1-role">معلمة مهارات رقمية</div>
-                <div class="exp-org" id="e1-org">وزارة التعليم</div>
-                <div class="exp-date" id="e1-date">أغسطس 2024 – حتى الآن</div>
-                <span class="exp-badge exp-current" id="e1-badge">● حالياً</span>
-              </div>
-              <span class="exp-arrow">›</span>
-            </div>
-            <div class="exp-tasks">
-              <ul id="e1-tasks">
-                <li>تصميم وحدات تعلم رقمي تفاعلية مدعومة بالذكاء الاصطناعي في البرمجة وتقنية المعلومات، تحوّل المناهج التقنية إلى تجارب تعلم عالية الأثر.</li>
-                <li>دمج أدوات التعلم الإلكتروني المتقدمة ومنصات إدارة التعلم LMS لتعزيز تفاعل الطلاب وتيسير التعليم القائم على التقنية.</li>
-                <li>تطبيق التقييمات الرقمية والمشاريع العملية لرصد التقدم ودعم ممارسات التدريس القائمة على البيانات.</li>
-              </ul>
-            </div>
+  <div class="view active" id="view-main">
+    <section id="hero">
+      <div class="hero-shell">
+        <div class="hero-copy">
+          <p class="eyebrow">تصميم تجارب · <bdi>EdTech</bdi> · <bdi>AI</bdi></p>
+          <h1>أماني المالكي</h1>
+          <p class="hero-sub">أصمم تجارب ومنتجات تعليمية رقمية تجمع بين التقنية والذكاء الاصطناعي.</p>
+          <div class="cta-row">
+            <a href="#work" class="btn btn-dark">استكشف أعمالي</a>
+            <a href="Amani_ALMalki_cv.pdf" class="btn btn-ghost" download="Amani_ALMalki_cv.pdf">تحميل السيرة الذاتية</a>
           </div>
         </div>
 
-        <!-- Job 2 -->
-        <div class="exp-item" onclick="toggleExp(this)">
-          <div class="exp-dot"></div>
-          <div class="exp-card">
-            <div class="exp-header">
-              <div class="exp-left">
-                <div class="exp-role" id="e2-role">مؤسِّسة مبادرة نقاء للتوعية الرقمية</div>
-                <div class="exp-org" id="e2-org">Naqa — مبادرة توعية رقمية</div>
-                <div class="exp-date" id="e2-date">يوليو 2025 – حتى الآن</div>
-                <span class="exp-badge exp-current" id="e2-badge">● حالياً</span>
-              </div>
-              <span class="exp-arrow">›</span>
-            </div>
-            <div class="exp-tasks">
-              <ul id="e2-tasks">
-                <li>أسّست وصمّمت مبادرة "نقاء"، وهي مبادرة رقمية تروّج للتوعية بمخاطر النفايات الإلكترونية والتخلص المسؤول من الأجهزة.</li>
-                <li>إنتاج ومشاركة محتوى توعية رقمي عبر منصات التواصل الاجتماعي لتعزيز الاستخدام المسؤول للتقنية.</li>
-              </ul>
-            </div>
+        <aside class="hero-float" aria-label="لمحة مهنية">
+          <div class="float-card float-card-main">
+            <p class="float-kicker">الآن</p>
+            <p class="float-title">معلمة مهارات رقمية</p>
+            <p class="float-meta">وزارة التعليم · منذ أغسطس ٢٠٢٤</p>
           </div>
-        </div>
-
-        <!-- Job 3 -->
-        <div class="exp-item" onclick="toggleExp(this)">
-          <div class="exp-dot"></div>
-          <div class="exp-card">
-            <div class="exp-header">
-              <div class="exp-left">
-                <div class="exp-role" id="e3-role">مؤسِّسة — Laptop Amani</div>
-                <div class="exp-org" id="e3-org">Laptop Amani، الطائف</div>
-                <div class="exp-date" id="e3-date">سبتمبر 2017 – حتى الآن</div>
-                <span class="exp-badge exp-current" id="e3-badge">● حالياً</span>
-              </div>
-              <span class="exp-arrow">›</span>
-            </div>
-            <div class="exp-tasks">
-              <ul id="e3-tasks">
-                <li>قدّمت خدمات الدعم التقني والصيانة لأكثر من 160 عميلاً، مما قلّص المشكلات التقنية بنسبة 99% وحسّن أداء الأجهزة وسهولة استخدامها.</li>
-                <li>طوّرت ونشرت أكثر من 100 قطعة محتوى رقمي حول التوعية التقنية، مما رفع تفاعل الجمهور وعزّز الكفاءة الرقمية للمستخدمين.</li>
-                <li>أنتجت أكثر من 250 أصل تعليمي متعدد الوسائط (عروض تقديمية، إنفوجرافيك، موشن جرافيك)، أسهمت في زيادة تفاعل المحتوى بنسبة 95% وتحسين فهم المواضيع التقنية المعقدة.</li>
-              </ul>
-            </div>
+          <div class="float-card float-card-side">
+            <p class="float-kicker">التخصص</p>
+            <p class="float-title"><bdi>eLXD</bdi></p>
+            <p class="float-meta">تصميم تجارب التعلم الإلكتروني</p>
           </div>
-        </div>
-
-        <!-- Job 4 -->
-        <div class="exp-item" onclick="toggleExp(this)">
-          <div class="exp-dot"></div>
-          <div class="exp-card">
-            <div class="exp-header">
-              <div class="exp-left">
-                <div class="exp-role" id="e4-role">مدربة حاسب آلي</div>
-                <div class="exp-org" id="e4-org">معهد الدراسات العربية للتدريب النسائي</div>
-                <div class="exp-date" id="e4-date">يونيو 2015 – أغسطس 2017</div>
-              </div>
-              <span class="exp-arrow">›</span>
-            </div>
-            <div class="exp-tasks">
-              <ul id="e4-tasks">
-                <li>تقديم تدريب شامل على مهارات الحاسب والمحو الأمية الرقمية، يشمل MS Office وصيانة الأجهزة والبرامج لتعزيز الإنتاجية في بيئة العمل.</li>
-                <li>تطوير مواد تدريب رقمية وتيسير ورش عمل عملية باستخدام أنشطة تعلم تفاعلية وأدوات وسائط متعددة.</li>
-                <li>تصميم خطط تدريبية تركّز على المتعلم ومصمَّمة وفق مستويات مهارات المشاركين لتحسين الانخراط ونتائج التعلم.</li>
-              </ul>
-            </div>
+          <div class="float-stat">
+            <span class="float-num">١٦٠</span>
+            <span class="float-label">أكثر من ١٦٠ عميلاً في الدعم التقني والتدريب</span>
           </div>
-        </div>
+        </aside>
+      </div>
+    </section>
 
-        <!-- Job 5 -->
-        <div class="exp-item" onclick="toggleExp(this)">
-          <div class="exp-dot"></div>
-          <div class="exp-card">
-            <div class="exp-header">
-              <div class="exp-left">
-                <div class="exp-role" id="e5-role">مدربة حاسب آلي</div>
-                <div class="exp-org" id="e5-org">معهد Silver Matrix العالي للتدريب</div>
-                <div class="exp-date" id="e5-date">أغسطس 2013 – يناير 2014</div>
-              </div>
-              <span class="exp-arrow">›</span>
-            </div>
-            <div class="exp-tasks">
-              <ul id="e5-tasks">
-                <li>إدارة بيانات تسجيل 500–900 متدرب شهرياً بدقة 99%، مما أسهم في رفع معدلات الإتمام من 70% إلى 90% من خلال سير عمل تسجيل مُحسَّنة وعمليات متابعة فعّالة.</li>
-                <li>تقديم تدريب شامل على مهارات الحاسب والمحو الأمية الرقمية، يشمل MS Office وصيانة الأجهزة والبرامج لتعزيز الإنتاجية في بيئة العمل.</li>
-                <li>تطوير مواد تدريب رقمية وتيسير ورش عمل عملية باستخدام أنشطة تعلم تفاعلية وأدوات وسائط متعددة.</li>
-              </ul>
-            </div>
-          </div>
-        </div>
+    <section id="work" class="section-alt">
+      <div class="container">
+        <header class="sec-head">
+          <p class="sec-index">٠١ — أعمالي</p>
+          <h2>أعمال وتجارب أنجزتها مؤخراً</h2>
+          <p class="sec-lead">مشاريع تعليمية رقمية تجمع التصميم، والتقنية، وقياس الأثر.</p>
+        </header>
 
-      </div>
-    </div>
-  </section>
-  <div class="divider"></div>
-
-  <!-- SKILLS -->
-  <section id="skills">
-    <div class="container">
-      <div class="sec-head fade">
-        <h2 id="skills-h">المهارات والخبرات</h2>
-        <p id="skills-sub">اختر فئة للاستكشاف</p>
-      </div>
-      <div class="skill-tabs fade">
-        <button class="s-tab on" onclick="showTab('ld',this)" id="tab-ld">التعلم والتطوير</button>
-        <button class="s-tab" onclick="showTab('id',this)" id="tab-id">التصميم التعليمي</button>
-        <button class="s-tab" onclick="showTab('tech',this)" id="tab-tech">التقنية</button>
-        <button class="s-tab" onclick="showTab('pm',this)" id="tab-pm">المهنية</button>
-      </div>
-      <div class="s-panel on" id="panel-ld">
-        <div class="skills-grid">
-          <div class="sk-card"><div class="sk-ic">📋</div><div class="sk-nm" id="sk1">تنسيق التدريب</div></div>
-          <div class="sk-card"><div class="sk-ic">📚</div><div class="sk-nm" id="sk2">برامج التعلم</div></div>
-          <div class="sk-card"><div class="sk-ic">⚙️</div><div class="sk-nm" id="sk3">عمليات التعلم</div></div>
-          <div class="sk-card"><div class="sk-ic">🌱</div><div class="sk-nm" id="sk4">تطوير الموظفين</div></div>
-          <div class="sk-card"><div class="sk-ic">🎯</div><div class="sk-nm" id="sk5">دعم الأداء</div></div>
-          <div class="sk-card"><div class="sk-ic">✅</div><div class="sk-nm" id="sk6">معايير الجودة</div></div>
-        </div>
-      </div>
-      <div class="s-panel" id="panel-id">
-        <div class="skills-grid">
-          <div class="sk-card"><div class="sk-ic">🔄</div><div class="sk-nm">ADDIE</div></div>
-          <div class="sk-card"><div class="sk-ic">🔁</div><div class="sk-nm">SAM</div></div>
-          <div class="sk-card"><div class="sk-ic">💽</div><div class="sk-nm" id="sk7">تصميم برامج التعلم</div></div>
-          <div class="sk-card"><div class="sk-ic">💡</div><div class="sk-nm" id="sk8">حلول التعلم الرقمي</div></div>
-          <div class="sk-card"><div class="sk-ic">📑</div><div class="sk-nm" id="sk9">التصميم التعليمي</div></div>
-          <div class="sk-card"><div class="sk-ic">📝</div><div class="sk-nm" id="sk10">السيناريو التعليمي</div></div>
-          <div class="sk-card"><div class="sk-ic">📊</div><div class="sk-nm" id="sk11">تصميم التقييم</div></div>
-        </div>
-      </div>
-      <div class="s-panel" id="panel-tech">
-        <div class="skills-grid">
-          <div class="sk-card"><div class="sk-ic">🌐</div><div class="sk-nm">HTML</div></div>
-          <div class="sk-card"><div class="sk-ic">🎨</div><div class="sk-nm">CSS</div></div>
-          <div class="sk-card"><div class="sk-ic">⚡</div><div class="sk-nm">JavaScript</div></div>
-          <div class="sk-card"><div class="sk-ic">🤖</div><div class="sk-nm">AI-Integration </div></div>
-          <div class="sk-card"><div class="sk-ic">🖥️</div><div class="sk-nm" id="sk12">منصات إدارة التعلم</div></div>
-          <div class="sk-card"><div class="sk-ic">📐</div><div class="sk-nm">Articulate Storyline</div></div>
-          <div class="sk-card"><div class="sk-ic">📡</div><div class="sk-nm"> Data-Integration</div></div>
-          <div class="sk-card"><div class="sk-ic">✏️</div><div class="sk-nm">Figma</div></div>
-          <div class="sk-card"><div class="sk-ic">📊</div><div class="sk-nm">Excel</div></div>
-          <div class="sk-card"><div class="sk-ic">📑</div><div class="sk-nm">PowerPoint</div></div>
-          <div class="sk-card"><div class="sk-ic">☁️</div><div class="sk-nm">Google Workspace</div></div>
-        </div>
-      </div>
-      <div class="s-panel" id="panel-pm">
-        <div class="skills-grid">
-          <div class="sk-card"><div class="sk-ic">📁</div><div class="sk-nm" id="sk13">إدارة المشاريع</div></div>
-          <div class="sk-card"><div class="sk-ic">🔀</div><div class="sk-nm">Agile</div></div>
-          <div class="sk-card"><div class="sk-ic">🏃</div><div class="sk-nm">Scrum</div></div>
-          <div class="sk-card"><div class="sk-ic">📈</div><div class="sk-nm" id="sk14">تطوير مؤشرات الأداء</div></div>
-          <div class="sk-card"><div class="sk-ic">🤝</div><div class="sk-nm" id="sk15">التواصل مع أصحاب المصلحة</div></div>
-          <div class="sk-card"><div class="sk-ic">🔍</div><div class="sk-nm" id="sk16">تحليل البيانات وقياس الأثر</div></div>
-        </div>
-      </div>
-    </div>
-  </section>
-  <div class="divider"></div>
-
-  <!-- PROJECTS🌷🌷🌷🌷🌷🌷🌷🌷🌷🌷🌷🌷🌷🌷🌷🌷🌷🌷🌷🌷🌷🌷🌷🌷🌷 -->
-  <section id="projects" style="background:var(--bg2)">
-    <div class="container">
-      <div class="sec-head fade">
-        <h2 id="proj-h">المشاريع المميزة</h2>
-        <p id="proj-sub">دراسات حالة في التصميم التعليمي</p>
-      </div>
-      <div class="proj-grid">
-      <div class="proj-card fade" onclick="openModal('naqa')">
-            <div class="proj-thumb"><img src="media/img.jpg" alt="e-waste" width="" height="">
-</div>
-          <div class="proj-body">
-            <div class="proj-cat" id="p1-cat">برنامج تعليمي · تصميم تعليمي · SAM</div>
-            <h3 id="p1-title"> برنامج نقاء التوعوي | تحدي رحلة الجهاز الأخير</h3>
-            <p id="p1-desc">تصميم برنامج توعوي رقمي تفاعلي حول النفايات الإلكترونية والاستدامة الرقمية</p>
+        <article class="feature-project" onclick="openModal('naqa')" tabindex="0" role="button" aria-label="فتح دراسة حالة برنامج نقاء">
+          <div class="feature-body">
+            <p class="proj-cat">برنامج تعليمي · تصميم تعليمي · <bdi>SAM</bdi></p>
+            <h3>برنامج نقاء التوعوي | تحدي رحلة الجهاز الأخير</h3>
+            <p>تصميم برنامج توعوي رقمي تفاعلي حول النفايات الإلكترونية والاستدامة الرقمية.</p>
             <div class="tag-row">
-              <span class="tag">SAM</span><span class="tag">Gamification</span><span class="tag">KPIs</span><span class="tag">LXD</span>
+              <span class="tag"><bdi>SAM</bdi></span>
+              <span class="tag">التلعيب</span>
+              <span class="tag">مؤشرات الأداء <bdi>KPIs</bdi></span>
+              <span class="tag"><bdi>LXD</bdi></span>
+            </div>
+            <span class="text-link">عرض دراسة الحالة <span class="dir-icon" aria-hidden="true">←</span></span>
+          </div>
+          <div class="feature-media">
+            <img src="media/img.jpg" alt="أجهزة إلكترونية تُجمع لإعادة التدوير ضمن برنامج نقاء" width="1200" height="800">
+          </div>
+        </article>
+
+        <div class="work-subhead">
+          <h3>معرض الأعمال</h3>
+          <p>وثائق، وسيناريوهات، ونماذج، ومواد تدريبية.</p>
+        </div>
+
+        <div class="gal-grid">
+          <button class="g-card" type="button" onclick="openGallery('docs')">
+            <span class="g-kicker">٠١</span>
+            <span class="g-title">وثائق التصميم التعليمي</span>
+            <span class="g-type">توثيق مراحل التحليل والتصميم</span>
+          </button>
+          <button class="g-card" type="button" onclick="openGallery('sb')">
+            <span class="g-kicker">٠٢</span>
+            <span class="g-title">السيناريوهات التعليمية</span>
+            <span class="g-type">تسلسل شاشات التعلم الإلكتروني</span>
+          </button>
+          <button class="g-card" type="button" onclick="openGallery('journey')">
+            <span class="g-kicker">٠٣</span>
+            <span class="g-title">خرائط رحلة المتعلم</span>
+            <span class="g-type">تجربة المستخدم <bdi>UX</bdi></span>
+          </button>
+          <button class="g-card" type="button" onclick="openGallery('pres')">
+            <span class="g-kicker">٠٤</span>
+            <span class="g-title">العروض التقديمية</span>
+            <span class="g-type">ورش عمل وجلسات معرفية</span>
+          </button>
+          <button class="g-card" type="button" onclick="openGallery('proto')">
+            <span class="g-kicker">٠٥</span>
+            <span class="g-title">نماذج المحتوى التعليمي</span>
+            <span class="g-type">نماذج أولية تفاعلية</span>
+          </button>
+          <button class="g-card" type="button" onclick="openGallery('train')">
+            <span class="g-kicker">٠٦</span>
+            <span class="g-title">المواد التدريبية</span>
+            <span class="g-type">أدلة المدرب وكتيبات المشارك</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="container">
+        <header class="sec-head">
+          <p class="sec-index">٠٢ — من أنا</p>
+          <h2>مرحباً، أنا أماني. أبني تجارب رقمية تصنع فرقاً.</h2>
+        </header>
+
+        <div class="about-layout">
+          <div class="about-copy">
+            <p>أؤمن أن التكنولوجيا تحرّك تطوير التعليم، وأن التعليم يوجّه استخدام التكنولوجيا نحو أثر حقيقي.</p>
+            <p>أعمل على هندسة حلول تعليمية رقمية تدمج الابتكار التقني وتصميم تجربة المتعلم، لبناء بيئات تفاعلية تلتزم بمعايير الجودة وتُنتج مخرجات قابلة للقياس.</p>
+            <div class="role-row">
+              <span class="role-pill"><bdi>ID</bdi> التصميم التعليمي</span>
+              <span class="role-pill"><bdi>LXD</bdi> تصميم تجارب التعلم</span>
+              <span class="role-pill"><bdi>EdTech</bdi> التقنية التعليمية</span>
+              <span class="role-pill"><bdi>QM</bdi> معايير الجودة</span>
             </div>
           </div>
+
+          <aside class="about-aside">
+            <div class="aside-card">
+              <p class="float-kicker">المسار</p>
+              <p>من تدريب الحاسب إلى تصميم تجارب تعلم مدعومة بالذكاء الاصطناعي <bdi>AI</bdi>.</p>
+            </div>
+            <div class="aside-card">
+              <p class="float-kicker">المبادرة</p>
+              <p>نقاء: توعية رقمية حول النفايات الإلكترونية والاستخدام المسؤول للتقنية.</p>
+            </div>
+          </aside>
         </div>
-        
+
+        <div class="block-head">
+          <h3>الخبرة المهنية</h3>
+          <p>انقري على أي تجربة لعرض المهام.</p>
+        </div>
+
+        <div class="exp-timeline" id="exp-timeline">
+          <article class="exp-item" onclick="toggleExp(this)">
+            <div class="exp-dot" aria-hidden="true"></div>
+            <div class="exp-card">
+              <div class="exp-header">
+                <div>
+                  <h4 class="exp-role">معلمة مهارات رقمية</h4>
+                  <p class="exp-org">وزارة التعليم</p>
+                  <p class="exp-date">أغسطس ٢٠٢٤ — حتى الآن</p>
+                  <span class="exp-badge">حالياً</span>
+                </div>
+                <span class="exp-arrow" aria-hidden="true">⌄</span>
+              </div>
+              <div class="exp-tasks">
+                <ul>
+                  <li>تصميم وحدات تعلم رقمي تفاعلية مدعومة بالذكاء الاصطناعي في البرمجة وتقنية المعلومات.</li>
+                  <li>دمج أدوات التعلم الإلكتروني ومنصات إدارة التعلم <bdi>LMS</bdi> لتعزيز تفاعل الطلاب.</li>
+                  <li>تطبيق التقييمات الرقمية والمشاريع العملية لدعم التدريس القائم على البيانات.</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+
+          <article class="exp-item" onclick="toggleExp(this)">
+            <div class="exp-dot" aria-hidden="true"></div>
+            <div class="exp-card">
+              <div class="exp-header">
+                <div>
+                  <h4 class="exp-role">مؤسِّسة مبادرة نقاء للتوعية الرقمية</h4>
+                  <p class="exp-org">نقاء — مبادرة توعية رقمية</p>
+                  <p class="exp-date">يوليو ٢٠٢٥ — حتى الآن</p>
+                  <span class="exp-badge">حالياً</span>
+                </div>
+                <span class="exp-arrow" aria-hidden="true">⌄</span>
+              </div>
+              <div class="exp-tasks">
+                <ul>
+                  <li>تأسيس وتصميم مبادرة نقاء للتوعية بمخاطر النفايات الإلكترونية والتخلص المسؤول من الأجهزة.</li>
+                  <li>إنتاج محتوى توعوي رقمي يعزّز الاستخدام المسؤول للتقنية.</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+
+          <article class="exp-item" onclick="toggleExp(this)">
+            <div class="exp-dot" aria-hidden="true"></div>
+            <div class="exp-card">
+              <div class="exp-header">
+                <div>
+                  <h4 class="exp-role">مؤسِّسة — <bdi>Laptop Amani</bdi></h4>
+                  <p class="exp-org"><bdi>Laptop Amani</bdi>، الطائف</p>
+                  <p class="exp-date">سبتمبر ٢٠١٧ — حتى الآن</p>
+                  <span class="exp-badge">حالياً</span>
+                </div>
+                <span class="exp-arrow" aria-hidden="true">⌄</span>
+              </div>
+              <div class="exp-tasks">
+                <ul>
+                  <li>تقديم الدعم التقني والصيانة لأكثر من ١٦٠ عميلاً، مع تحسّن واضح في أداء الأجهزة.</li>
+                  <li>نشر أكثر من ١٠٠ مادة رقمية حول التوعية التقنية والكفاءة الرقمية.</li>
+                  <li>إنتاج أكثر من ٢٥٠ أصلاً تعليمياً متعدد الوسائط لشرح الموضوعات التقنية المعقدة.</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+
+          <article class="exp-item" onclick="toggleExp(this)">
+            <div class="exp-dot" aria-hidden="true"></div>
+            <div class="exp-card">
+              <div class="exp-header">
+                <div>
+                  <h4 class="exp-role">مدربة حاسب آلي</h4>
+                  <p class="exp-org">معهد الدراسات العربية للتدريب النسائي</p>
+                  <p class="exp-date">يونيو ٢٠١٥ — أغسطس ٢٠١٧</p>
+                </div>
+                <span class="exp-arrow" aria-hidden="true">⌄</span>
+              </div>
+              <div class="exp-tasks">
+                <ul>
+                  <li>تقديم تدريب على مهارات الحاسب والمحو الأمية الرقمية، بما في ذلك <bdi>MS Office</bdi> وصيانة الأجهزة.</li>
+                  <li>تطوير مواد تدريب رقمية وتيسير ورش عمل عملية بأنشطة تفاعلية.</li>
+                  <li>تصميم خطط تدريبية تركّز على المتعلم وفق مستويات المشاركين.</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+
+          <article class="exp-item" onclick="toggleExp(this)">
+            <div class="exp-dot" aria-hidden="true"></div>
+            <div class="exp-card">
+              <div class="exp-header">
+                <div>
+                  <h4 class="exp-role">مدربة حاسب آلي</h4>
+                  <p class="exp-org">معهد <bdi>Silver Matrix</bdi> العالي للتدريب</p>
+                  <p class="exp-date">أغسطس ٢٠١٣ — يناير ٢٠١٤</p>
+                </div>
+                <span class="exp-arrow" aria-hidden="true">⌄</span>
+              </div>
+              <div class="exp-tasks">
+                <ul>
+                  <li>إدارة بيانات تسجيل ٥٠٠–٩٠٠ متدرب شهرياً بدقة عالية، مع رفع معدلات الإتمام.</li>
+                  <li>تقديم تدريب شامل على مهارات الحاسب والإنتاجية في بيئة العمل.</li>
+                  <li>تطوير مواد تدريب رقمية وتيسير ورش عمل عملية.</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="block-head">
+          <h3>الشهادات الاحترافية</h3>
+          <p>اعتمادات في التصميم، والإدارة، والذكاء الاصطناعي في التعليم.</p>
+        </div>
+
+        <div class="cert-grid">
+          <article class="cert-card">
+            <h4>مقدمة في مؤشرات الأداء <bdi>KPIs</bdi></h4>
+            <p>قياس النجاح في الأعمال</p>
+          </article>
+          <article class="cert-card">
+            <h4>إدارة المشاريع الرشيقة <bdi>Agile</bdi></h4>
+            <p>شهادة مهنية</p>
+          </article>
+          <article class="cert-card">
+            <h4>التصميم التعليمي</h4>
+            <p>المبادئ الأساسية والممارسة</p>
+          </article>
+          <article class="cert-card">
+            <h4><bdi>eLXD</bdi></h4>
+            <p>تصميم تجارب التعلم الإلكتروني</p>
+          </article>
+          <article class="cert-card">
+            <h4><bdi>OTT</bdi></h4>
+            <p>التدريس والتدريب عبر الإنترنت</p>
+          </article>
+          <article class="cert-card">
+            <h4>التفكير التصميمي للمبتكرين</h4>
+            <p>الابتكار وحل المشكلات</p>
+          </article>
+          <article class="cert-card">
+            <h4>الذكاء الاصطناعي التوليدي شريكاً في تصميم التعلم</h4>
+            <p>الذكاء الاصطناعي <bdi>AI</bdi> في التعليم</p>
+          </article>
+        </div>
       </div>
-    </div>
-  </section>
-  <div class="divider"></div>
+    </section>
 
-  <!-- GALLERY -->
-  <section id="gallery">
-    <div class="container">
-      <div class="sec-head fade">
-        <h2 id="gal-h">معرض الأعمال</h2>
-        <p id="gal-sub">انقر على أي بطاقة لاستعراض تفاصيلها</p>
-      </div>
-      <div class="gal-grid fade">
-        <div class="g-card" onclick="openGallery('docs')">
-          <div class="g-icon">📋</div>
-          <div class="g-title" id="g1">وثائق التصميم التعليمي</div>
-          <div class="g-type" id="gt1">Documentation</div>
+    <section id="services" class="section-alt">
+      <div class="container">
+        <header class="sec-head">
+          <p class="sec-index">٠٣ — ماذا أقدم</p>
+          <h2>كيف يمكنني المساهمة؟</h2>
+          <p class="sec-lead">أصمم حلولاً تعليمية رقمية قابلة للتطبيق والقياس، من الفكرة حتى التجربة.</p>
+        </header>
+
+        <div class="service-list">
+          <article class="service-item">
+            <span class="service-num">٠١</span>
+            <div>
+              <h3>تصميم تجارب التعلم <bdi>LXD</bdi> و <bdi>eLXD</bdi></h3>
+              <p>بناء رحلات تعلم رقمية تركّز على المتعلم، من السيناريو حتى النموذج التفاعلي.</p>
+            </div>
+          </article>
+          <article class="service-item">
+            <span class="service-num">٠٢</span>
+            <div>
+              <h3>التقنية التعليمية <bdi>EdTech</bdi> والذكاء الاصطناعي <bdi>AI</bdi></h3>
+              <p>توظيف الأدوات والمنصات والذكاء الاصطناعي لصناعة محتوى وتجارب أعلى أثراً.</p>
+            </div>
+          </article>
+          <article class="service-item">
+            <span class="service-num">٠٣</span>
+            <div>
+              <h3>التصميم التعليمي ومعايير الجودة</h3>
+              <p>تطبيق نماذج مثل <bdi>ADDIE</bdi> و <bdi>SAM</bdi>، وربط الأهداف بالتقييم ومؤشرات الأداء.</p>
+            </div>
+          </article>
+          <article class="service-item">
+            <span class="service-num">٠٤</span>
+            <div>
+              <h3>التدريب وبناء القدرات الرقمية</h3>
+              <p>تصميم مواد وورش عمل تنمّي المهارات الرقمية وتدعم الأداء في بيئة العمل والتعلم.</p>
+            </div>
+          </article>
         </div>
-        <div class="g-card" onclick="openGallery('sb')">
-          <div class="g-icon">🎬</div>
-          <div class="g-title" id="g2">السيناريوهات التعليمية</div>
-          <div class="g-type" id="gt2">Storyboards</div>
+
+        <div class="block-head">
+          <h3>المهارات</h3>
+          <p>اختاري فئة للاستكشاف.</p>
         </div>
-        <div class="g-card" onclick="openGallery('journey')">
-          <div class="g-icon">🗺️</div>
-          <div class="g-title" id="g3">خرائط رحلة المتعلم</div>
-          <div class="g-type" id="gt3">UX Design</div>
+
+        <div class="skill-tabs" role="tablist" aria-label="فئات المهارات">
+          <button class="s-tab on" type="button" onclick="showTab('ld', this)">التعلم والتطوير</button>
+          <button class="s-tab" type="button" onclick="showTab('id', this)">التصميم التعليمي</button>
+          <button class="s-tab" type="button" onclick="showTab('tech', this)">التقنية</button>
+          <button class="s-tab" type="button" onclick="showTab('pm', this)">المهارات المهنية</button>
         </div>
-        <div class="g-card" onclick="openGallery('pres')">
-          <div class="g-icon">📊</div>
-          <div class="g-title" id="g4">العروض التقديمية</div>
-          <div class="g-type" id="gt4">Presentations</div>
-        </div>
-        <div class="g-card" onclick="openGallery('proto')">
-          <div class="g-icon">🎓</div>
-          <div class="g-title" id="g5">نماذج المحتوى التعليمي</div>
-          <div class="g-type" id="gt5">eLearning</div>
-        </div>
-        <div class="g-card" onclick="openGallery('train')">
-          <div class="g-icon">📁</div>
-          <div class="g-title" id="g6">المواد التدريبية</div>
-          <div class="g-type" id="gt6">L&D Resources</div>
-        </div>
-      </div>
-    </div>
-  </section>
-  <div class="divider"></div>
 
-  <!-- CERTS -->
-  <section id="certs" style="background:var(--bg2)">
-    <div class="container">
-      <div class="sec-head fade">
-        <h2 id="cert-h">الشهادات الاحترافية</h2>
-        <p id="cert-sub">التطوير المهني والاعتمادات</p>
-      </div>
-      <div class="cert-grid fade">
-        <div class="cert-card"><div class="cert-ic">📈</div><div class="cert-info"><h4>Introduction to KPIs</h4><p>Measuring Success in Business</p></div></div>
-        <div class="cert-card"><div class="cert-ic">🔀</div><div class="cert-info"><h4>Agile Project Management</h4><p>Professional Certification</p></div></div>
-        <div class="cert-card"><div class="cert-ic">🎨</div><div class="cert-info"><h4 id="cert1">التصميم التعليمي</h4><p>Core Principles & Practice</p></div></div>
-        <div class="cert-card"><div class="cert-ic">✨</div><div class="cert-info"><h4>eLXD</h4><p>eLearning Experience Design</p></div></div>
-        <div class="cert-card"><div class="cert-ic">✍</div><div class="cert-info"><h4>OTT</h4><p>Online Teaching and Training</p></div></div>
-        <div class="cert-card"><div class="cert-ic">💡</div><div class="cert-info"><h4>Design Thinking for Innovators</h4><p>Innovation & Problem Solving</p></div></div>
-        <div class="cert-card"><div class="cert-ic">🤖</div><div class="cert-info"><h4>Generative AI as a Learning Design Partner</h4><p>AI in Education</p></div></div>
-      </div>
-    </div>
-  </section>
-
-  <!-- FOOTER -->
-  <footer>
-    <div class="foot-name" id="foot-name">متخصصة في التعلم والتطوير</div>
-    <div class="foot-tag" id="foot-tag">أصمم تجارب تعلم رقمية ذات أثر حقيقي</div>
-    <div class="foot-links">
-      <a href="https://www.linkedin.com/in/iamaninet/" target="_blank" class="btn btn-ghost" style="font-size:13px;padding:7px 15px">🔗 <span id="f-li">لينكد إن</span></a>
-      <a href="mailto:iamaninet@gmail.com" class="btn btn-ghost" style="font-size:13px;padding:7px 15px">✉ <span id="f-em">البريد الإلكتروني</span></a>
-      <a href="Amani_ALMalki_cv.pdf" target="_blank" class="btn btn-ghost" style="font-size:13px;padding:7px 15px" download="Amani_ALMalki_cv.pdf">↓ <span id="f-cv">تحميل السيرة الذاتية</span></a>
-    </div>
-    <div class="foot-copy" id="foot-copy">© 2026 · جميع الحقوق محفوظة · بُني بشغف للتعلم</div>
-  </footer>
-</div>
-
-<!-- ═══════════════════════════════════════════════
-     PROJECT MODAL 😄😄😄😄😄😄😄😄😄😄😄😄😄😄😄😄
-═══════════════════════════════════════════════ -->
-<div class="overlay" id="proj-modal">
-  <div class="modal">
-    <button class="modal-close" onclick="closeModal()" id="mc">✕ إغلاق</button>
-    <h2 id="m-title"></h2>
-    <div id="m-body" style="padding: 15px 0;"></div>
-  </div>
-</div>
-
-<!-- ═══════════════════════════════════════════════
-     GALLERY SUBPAGE VIEWS
-═══════════════════════════════════════════════ -->
-
-<!-- ── DOCS ── -->
-<div class="view" id="view-docs">
-  <div class="sub-bar">
-    <button class="back-btn" onclick="closeGallery()"><span id="bb1">← رجوع</span></button>
-    <div class="breadcrumb" id="bc1"><span id="bc1g">المعرض</span> / <span>وثائق التصميم</span></div>
-  </div>
-  <div class="sub-content">
-    <div class="sub-hero">
-      <h2 id="docs-h">وثائق التصميم التعليمي</h2>
-      <p id="docs-p">مجموعة من وثائق التصميم التعليمي التي توثّق مراحل التحليل والتصميم والتطوير وفق نماذج معتمدة.</p>
-      <div class="stags"><span class="stag">ADDIE</span><span class="stag">SAM</span><span class="stag">تحليل الاحتياجات</span><span class="stag">تصميم المقررات</span></div>
-    </div>
-    <div class="doc-viewer">
-      <div class="doc-bar">
-        <div class="doc-tabs">
-          <button class="d-tab on" onclick="dTab('dov',this)" id="dt1"> نموذج SAM </button>
-          <button class="d-tab" onclick="dTab('dan',this)" id="dt2">نموذج ADDIE</button>
-          <button class="d-tab" onclick="dTab('ddes',this)" id="dt3"> ----- </button>
-        </div>
-        <button class="ctrl-btn" style="font-size:11px">↓</button>
-      </div>
-      <div class="doc-body">
-        <div class="d-sec on" id="dov">
-          <div class="doc-row">
-
-<!-- كود عرض الـ PDF المباشر داخل الـ Modal -->
-<div style="width: 100%; height: 70vh; overflow-y: auto; -webkit-overflow-scrolling: touch; border-radius: 8px;">
-  <object 
-    data="file/sam_model.pdf#view=FitH&toolbar=0&navpanes=0" 
-    type="application/pdf" 
-    width="100%" 
-    height="100%" 
-    style="min-height: 100%;">
-    
-    <!-- خيار احتياطي في حال عدم دعم المتصفح -->
-    <iframe 
-      src="file/sam_model.pdf#view=FitH&toolbar=0&navpanes=0" 
-      width="100%" 
-      height="100%" 
-      style="border: none;">
-    </iframe>
-  </object>
-</div>
-</div>
-
-
+        <div class="s-panel on" id="panel-ld">
+          <div class="skills-grid">
+            <div class="sk-card">تنسيق التدريب</div>
+            <div class="sk-card">برامج التعلم</div>
+            <div class="sk-card">عمليات التعلم</div>
+            <div class="sk-card">تطوير الموظفين</div>
+            <div class="sk-card">دعم الأداء</div>
+            <div class="sk-card">معايير الجودة</div>
           </div>
         </div>
-        <div class="d-sec" id="dan">
-          <div style="width: 100%; height: 70vh; overflow-y: auto; -webkit-overflow-scrolling: touch; border-radius: 8px;">
-  <object 
-    data="file/addie_model.pdf#view=FitH&toolbar=0&navpanes=0" 
-    type="application/pdf" 
-    width="100%" 
-    height="100%" 
-    style="min-height: 100%;">
-    
-    <!-- خيار احتياطي في حال عدم دعم المتصفح -->
-    <iframe 
-      src="file/addie_model.pdf#view=FitH&toolbar=0&navpanes=0" 
-      width="100%" 
-      height="100%" 
-      style="border: none;">
-    </iframe>
-  </object>
-</div>
-
+        <div class="s-panel" id="panel-id">
+          <div class="skills-grid">
+            <div class="sk-card"><bdi>ADDIE</bdi></div>
+            <div class="sk-card"><bdi>SAM</bdi></div>
+            <div class="sk-card">تصميم برامج التعلم</div>
+            <div class="sk-card">حلول التعلم الرقمي</div>
+            <div class="sk-card">التصميم التعليمي</div>
+            <div class="sk-card">السيناريو التعليمي</div>
+            <div class="sk-card">تصميم التقييم</div>
+          </div>
         </div>
-        <div class="d-sec" id="ddes">
-          
+        <div class="s-panel" id="panel-tech">
+          <div class="skills-grid">
+            <div class="sk-card"><bdi>HTML</bdi></div>
+            <div class="sk-card"><bdi>CSS</bdi></div>
+            <div class="sk-card"><bdi>JavaScript</bdi></div>
+            <div class="sk-card">دمج الذكاء الاصطناعي <bdi>AI</bdi></div>
+            <div class="sk-card">منصات إدارة التعلم <bdi>LMS</bdi></div>
+            <div class="sk-card"><bdi>Articulate Storyline</bdi></div>
+            <div class="sk-card">تكامل البيانات</div>
+            <div class="sk-card"><bdi>Figma</bdi></div>
+            <div class="sk-card"><bdi>Excel</bdi></div>
+            <div class="sk-card"><bdi>PowerPoint</bdi></div>
+            <div class="sk-card"><bdi>Google Workspace</bdi></div>
+          </div>
+        </div>
+        <div class="s-panel" id="panel-pm">
+          <div class="skills-grid">
+            <div class="sk-card">إدارة المشاريع</div>
+            <div class="sk-card"><bdi>Agile</bdi></div>
+            <div class="sk-card"><bdi>Scrum</bdi></div>
+            <div class="sk-card">تطوير مؤشرات الأداء</div>
+            <div class="sk-card">التواصل مع أصحاب المصلحة</div>
+            <div class="sk-card">تحليل البيانات وقياس الأثر</div>
+          </div>
         </div>
       </div>
+    </section>
+
+    <section id="contact">
+      <div class="container contact-layout">
+        <header class="sec-head contact-head">
+          <p class="sec-index">٠٤ — تواصل معي</p>
+          <h2>لنبنِ شيئاً مميزاً معاً</h2>
+          <p class="sec-lead">إذا كان لديك مشروع لتجربة تعليمية رقمية، يسعدني أن نبدأ الحوار.</p>
+        </header>
+        <div class="contact-actions">
+          <a class="contact-card" href="mailto:iamaninet@gmail.com">
+            <span class="float-kicker">البريد الإلكتروني</span>
+            <strong dir="ltr">iamaninet@gmail.com</strong>
+          </a>
+          <a class="contact-card" href="https://www.linkedin.com/in/iamaninet/" target="_blank" rel="noopener noreferrer">
+            <span class="float-kicker">لينكد إن</span>
+            <strong>الملف المهني</strong>
+          </a>
+          <a class="contact-card" href="Amani_ALMalki_cv.pdf" download="Amani_ALMalki_cv.pdf">
+            <span class="float-kicker">السيرة الذاتية</span>
+            <strong>تحميل الملف</strong>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="foot-name">أماني المالكي</div>
+      <p class="foot-tag">أصمم تجارب ومنتجات تعليمية رقمية تجمع بين التقنية والذكاء الاصطناعي.</p>
+      <p class="foot-copy">© ٢٠٢٦ · جميع الحقوق محفوظة</p>
+    </footer>
+  </div>
+
+  <div class="overlay" id="proj-modal" role="dialog" aria-modal="true" aria-labelledby="m-title">
+    <div class="modal">
+      <button class="modal-close" type="button" onclick="closeModal()">إغلاق</button>
+      <h2 id="m-title"></h2>
+      <div id="m-body" class="modal-body"></div>
     </div>
   </div>
-</div>
 
-<!-- ── STORYBOARDS ── -->
-<div class="view" id="view-sb">
-  <!-- شريط الملاحة والتنقل -->
-  <div class="sub-bar">
-    <button class="back-btn" onclick="closeGallery()">
-      <span id="bb2">← رجوع</span>
-    </button>
-    <div class="breadcrumb">
-      <span id="bc2g">المعرض</span> / <span id="bc2s">السيناريوهات</span>
+  <div class="view" id="view-docs">
+    <div class="sub-bar">
+      <button class="back-btn" type="button" onclick="closeGallery()">
+        <span class="dir-icon" aria-hidden="true">→</span>
+        رجوع
+      </button>
+      <div class="breadcrumb"><span>أعمالي</span> / <span>وثائق التصميم</span></div>
     </div>
-  </div>
-
-  <!-- المحتوى الرئيسي -->
-  <div class="sub-content">
-    <!-- القسم التعريفي -->
-    <div class="sub-hero">
-      <h2 id="sb-h">السيناريوهات التعليمية</h2>
-      <p id="sb-p">تصور مرئي لتسلسل شاشات وحدات التعلم الإلكتروني قبل الدخول في مرحلة التطوير.</p>
-      <div class="stags">
-        <span class="stag">eLearning</span>
-        <span class="stag">Articulate</span>
-        <span class="stag">UX</span>
-      </div>
-    </div>
-
-    <!-- قسم نماذج التصميم التعليمي (SAM & ADDIE) -->
-    <div class="doc-werr">
-      <div class="doc-barr">
-        <div class="doc-tabss">
-          <button class="d-tabb on" onclick="sTab('d', this)" id="ct1">تصميم سيناريو نقاء</button>
-          <button class="d-tabb" onclick="sTab('dd', this)" id="ct2">------ </button>
-          <button class="d-tabb" onclick="sTab('ddd', this)" id="ct3">-----</button>
+    <div class="sub-content">
+      <div class="sub-hero">
+        <h2>وثائق التصميم التعليمي</h2>
+        <p>مجموعة وثائق توثّق مراحل التحليل والتصميم والتطوير وفق نماذج معتمدة.</p>
+        <div class="stags">
+          <span class="stag"><bdi>ADDIE</bdi></span>
+          <span class="stag"><bdi>SAM</bdi></span>
+          <span class="stag">تحليل الاحتياجات</span>
+          <span class="stag">تصميم المقررات</span>
         </div>
-        <button class="ctrl-btn" style="font-size:11px">↓</button>
       </div>
-
-      <div class="doc-bodyy">
-        <!-- القسم الأول: نموذج SAM -->
-        <div class="d-secc on" id="d">
-          <div class="doc-ww">
-            <div style="width: 100%; height: 100%; overflow-y: auto; -webkit-overflow-scrolling: touch; border-radius: 8px;">
-              <object data="file/id_storyboard.pdf#view=FitH&toolbar=0&navpanes=0" type="application/pdf" width="100%" height="100%">
-                <iframe src="file/id_storyboard.pdf#view=FitH&toolbar=0&navpanes=0" width="100%" height="100%" style="border: none;"></iframe>
+      <div class="doc-viewer">
+        <div class="doc-bar">
+          <div class="doc-tabs">
+            <button class="d-tab on" type="button" onclick="dTab('dov', this)">نموذج <bdi>SAM</bdi></button>
+            <button class="d-tab" type="button" onclick="dTab('dan', this)">نموذج <bdi>ADDIE</bdi></button>
+          </div>
+        </div>
+        <div class="doc-body">
+          <div class="d-sec on" id="dov">
+            <div class="pdf-frame">
+              <object data="file/sam_model.pdf#view=FitH&amp;toolbar=0&amp;navpanes=0" type="application/pdf" width="100%" height="100%">
+                <iframe src="file/sam_model.pdf#view=FitH&amp;toolbar=0&amp;navpanes=0" title="نموذج SAM" width="100%" height="100%"></iframe>
+              </object>
+            </div>
+          </div>
+          <div class="d-sec" id="dan">
+            <div class="pdf-frame">
+              <object data="file/addie_model.pdf#view=FitH&amp;toolbar=0&amp;navpanes=0" type="application/pdf" width="100%" height="100%">
+                <iframe src="file/addie_model.pdf#view=FitH&amp;toolbar=0&amp;navpanes=0" title="نموذج ADDIE" width="100%" height="100%"></iframe>
               </object>
             </div>
           </div>
         </div>
+      </div>
+    </div>
+  </div>
 
-        <!-- القسم الثاني: نموذج ADDIE -->
-        <div class="d-secc" id="dd">
-          <div class="doc-ww">
-            <div style="width: 100%; height: 100%; overflow-y: auto; -webkit-overflow-scrolling: touch; border-radius: 8px;">
-              <object data="" type="application/pdf" width="100%" height="100%">
-                <iframe src="" width="100%" height="100%" style="border: none;"></iframe>
-              </object>
-            </div>
+  <div class="view" id="view-sb">
+    <div class="sub-bar">
+      <button class="back-btn" type="button" onclick="closeGallery()">
+        <span class="dir-icon" aria-hidden="true">→</span>
+        رجوع
+      </button>
+      <div class="breadcrumb"><span>أعمالي</span> / <span>السيناريوهات</span></div>
+    </div>
+    <div class="sub-content">
+      <div class="sub-hero">
+        <h2>السيناريوهات التعليمية</h2>
+        <p>تصور مرئي لتسلسل شاشات وحدات التعلم الإلكتروني قبل مرحلة التطوير.</p>
+        <div class="stags">
+          <span class="stag">تعلم إلكتروني</span>
+          <span class="stag"><bdi>Articulate</bdi></span>
+          <span class="stag">تجربة المستخدم <bdi>UX</bdi></span>
+        </div>
+      </div>
+      <div class="doc-viewer">
+        <div class="doc-bar">
+          <div class="doc-tabs">
+            <button class="d-tab on" type="button">سيناريو نقاء</button>
           </div>
         </div>
-
-        <!-- القسم الثالث: الاحتياطي/المستقبلي -->
-        <div class="d-secc" id="ddd">
-          <div class="doc-ww">
-            <!-- محتوى القسم الثالث إن وجد -->
-          </div>
+        <div class="pdf-frame">
+          <object data="file/id_storyboard.pdf#view=FitH&amp;toolbar=0&amp;navpanes=0" type="application/pdf" width="100%" height="100%">
+            <iframe src="file/id_storyboard.pdf#view=FitH&amp;toolbar=0&amp;navpanes=0" title="سيناريو نقاء" width="100%" height="100%"></iframe>
+          </object>
         </div>
       </div>
     </div>
   </div>
 
-  <!-- النافذة المنبثقة (Overlay) -->
-  <div class="sub-overlay" id="sb-ov" onclick="closeDet('sb-ov',event)">
-    <div class="det-box">
-      <button class="det-close" onclick="closeDet('sb-ov')">✕</button>
-      <h3 id="sbd-t"></h3>
-      <p id="sbd-d"></p>
-      <div class="stags" id="sbd-tags"></div>
+  <div class="view" id="view-journey">
+    <div class="sub-bar">
+      <button class="back-btn" type="button" onclick="closeGallery()">
+        <span class="dir-icon" aria-hidden="true">→</span>
+        رجوع
+      </button>
+      <div class="breadcrumb"><span>أعمالي</span> / <span>خريطة الرحلة</span></div>
     </div>
-  </div>
-</div>
-
-
-<!-- ── JOURNEY ── -->
-<div class="view" id="view-journey">
-  <div class="sub-bar">
-    <button class="back-btn" onclick="closeGallery()"><span id="bb3">← رجوع</span></button>
-    <div class="breadcrumb"><span id="bc3g">المعرض</span> / <span id="bc3s">خريطة الرحلة</span></div>
-  </div>
-  <div class="sub-content">
-    <div class="sub-hero">
-      <h2 id="jrn-h">خريطة رحلة المتعلم</h2>
-      <p id="jrn-p">تصور مراحل تجربة الطالب من لحظة الاكتشاف حتى التطبيق الفعلي.</p>
-    </div>
-    <div class="jrn-wrap">
-      <div class="j-phases" id="j-phases"></div>
-      <div class="emo-wrap">
-        <div class="emo-track" id="emo-track"></div>
-        <div class="emo-bars-lbl" id="emo-blbls"></div>
+    <div class="sub-content">
+      <div class="sub-hero">
+        <h2>خريطة رحلة المتعلم</h2>
+        <p>تصور مراحل تجربة المتعلم من الاكتشاف حتى التطبيق الفعلي.</p>
+      </div>
+      <div class="jrn-wrap">
+        <div class="j-phases" id="j-phases"></div>
+        <p class="emo-lbl">مستوى الانخراط عبر المراحل — اختاري عموداً للاستكشاف</p>
+        <div class="emo-wrap">
+          <div class="emo-track" id="emo-track"></div>
+          <div class="emo-bars-lbl" id="emo-blbls"></div>
+        </div>
+      </div>
+      <div class="jrn-detail" id="jrn-detail">
+        <div class="jd-phase" id="jd-phase"></div>
+        <div class="jd-title" id="jd-title"></div>
+        <div class="jd-desc" id="jd-desc"></div>
       </div>
     </div>
-    <div class="jrn-detail" id="jrn-detail">
-      <div class="jd-phase" id="jd-phase"></div>
-      <div class="jd-title" id="jd-title"></div>
-      <div class="jd-desc" id="jd-desc"></div>
+  </div>
+
+  <div class="view" id="view-pres">
+    <div class="sub-bar">
+      <button class="back-btn" type="button" onclick="closeGallery()">
+        <span class="dir-icon" aria-hidden="true">→</span>
+        رجوع
+      </button>
+      <div class="breadcrumb"><span>أعمالي</span> / <span>العروض</span></div>
+    </div>
+    <div class="sub-content">
+      <div class="sub-hero">
+        <h2>العروض التقديمية</h2>
+        <p>عروض ورش العمل والمؤتمرات التعليمية وجلسات المشاركة المعرفية.</p>
+      </div>
+      <div class="pres-grid" id="pres-grid"></div>
+    </div>
+    <div class="sub-overlay" id="pres-ov" onclick="closeDet('pres-ov', event)">
+      <div class="det-box">
+        <button class="det-close" type="button" onclick="closeDet('pres-ov')" aria-label="إغلاق">إغلاق</button>
+        <h3 id="presd-t"></h3>
+        <p id="presd-d"></p>
+        <div class="stags" id="presd-tags"></div>
+      </div>
     </div>
   </div>
-</div>
 
-<!-- ── PRESENTATIONS ── -->
-<div class="view" id="view-pres">
-  <div class="sub-bar">
-    <button class="back-btn" onclick="closeGallery()"><span id="bb4">← رجوع</span></button>
-    <div class="breadcrumb"><span id="bc4g">المعرض</span> / <span id="bc4s">العروض</span></div>
-  </div>
-  <div class="sub-content">
-    <div class="sub-hero">
-      <h2 id="pres-h">العروض التقديمية</h2>
-      <p id="pres-p">عروض ورش العمل والمؤتمرات التعليمية وجلسات المشاركة المعرفية.</p>
+  <div class="view" id="view-proto">
+    <div class="sub-bar">
+      <button class="back-btn" type="button" onclick="closeGallery()">
+        <span class="dir-icon" aria-hidden="true">→</span>
+        رجوع
+      </button>
+      <div class="breadcrumb"><span>أعمالي</span> / <span>النماذج</span></div>
     </div>
-    <div class="pres-grid" id="pres-grid"></div>
-  </div>
-  <div class="sub-overlay" id="pres-ov" onclick="closeDet('pres-ov',event)">
-    <div class="det-box">
-      <button class="det-close" onclick="closeDet('pres-ov')">✕</button>
-      <h3 id="presd-t"></h3><p id="presd-d"></p><div class="stags" id="presd-tags"></div>
+    <div class="sub-content">
+      <div class="sub-hero">
+        <h2>نماذج المحتوى التعليمي</h2>
+        <p>نماذج أولية تفاعلية لوحدات التعلم الإلكتروني قبل الإنتاج النهائي.</p>
+      </div>
+      <div class="proto-grid" id="proto-grid"></div>
     </div>
-  </div>
-</div>
-
-<!-- ── PROTOTYPES ── -->
-<div class="view" id="view-proto">
-  <div class="sub-bar">
-    <button class="back-btn" onclick="closeGallery()"><span id="bb5">← رجوع</span></button>
-    <div class="breadcrumb"><span id="bc5g">المعرض</span> / <span id="bc5s">النماذج</span></div>
-  </div>
-  <div class="sub-content">
-    <div class="sub-hero">
-      <h2 id="proto-h">نماذج المحتوى التعليمي</h2>
-      <p id="proto-p">نماذج أولية تفاعلية لوحدات التعلم الإلكتروني قبل الإنتاج النهائي.</p>
-    </div>
-    <div class="proto-grid" id="proto-grid"></div>
-  </div>
-  <div class="sub-overlay" id="proto-ov" onclick="closeDet('proto-ov',event)">
-    <div class="det-box">
-      <button class="det-close" onclick="closeDet('proto-ov')">✕</button>
-
-      <h3 id="protod-t"></h3>
-      <p id="protod-d"></p>
-      <div class="stags" id="protod-tags"></div>
-        <div class="link1">
-           <a href="https://naqaedu.pages.dev/" target="_blank">📎نقاء | رحلة الجهاز الأخير </a>
-        </div>
-
-           <div>
-        <iframe src="https://naqaedu.pages.dev/" width="100%" height="400px" title="رحلة الجهاز  الأخير"></iframe>
-           </div>
-           
+    <div class="sub-overlay" id="proto-ov" onclick="closeDet('proto-ov', event)">
+      <div class="det-box det-box-wide">
+        <button class="det-close" type="button" onclick="closeDet('proto-ov')" aria-label="إغلاق">إغلاق</button>
+        <h3 id="protod-t"></h3>
+        <p id="protod-d"></p>
+        <div class="stags" id="protod-tags"></div>
+        <p class="proto-link"><a href="https://naqaedu.pages.dev/" target="_blank" rel="noopener noreferrer">فتح نموذج نقاء | رحلة الجهاز الأخير</a></p>
+        <iframe src="https://naqaedu.pages.dev/" title="نموذج نقاء: رحلة الجهاز الأخير" class="proto-frame"></iframe>
+      </div>
     </div>
   </div>
-</div>
 
-<!-- ── TRAINING ── -->
-<div class="view" id="view-train">
-  <div class="sub-bar">
-    <button class="back-btn" onclick="closeGallery()"><span id="bb6">← رجوع</span></button>
-    <div class="breadcrumb"><span id="bc6g">المعرض</span> / <span id="bc6s">المواد التدريبية</span></div>
-  </div>
-  <div class="sub-content">
-    <div class="sub-hero">
-      <h2 id="train-h">المواد التدريبية</h2>
-      <p id="train-p">أدلة المدربين، وكتيبات المشاركين، والأوراق العملية لبرامج التدريب.</p>
+  <div class="view" id="view-train">
+    <div class="sub-bar">
+      <button class="back-btn" type="button" onclick="closeGallery()">
+        <span class="dir-icon" aria-hidden="true">→</span>
+        رجوع
+      </button>
+      <div class="breadcrumb"><span>أعمالي</span> / <span>المواد التدريبية</span></div>
     </div>
-    <div class="train-list" id="train-list"></div>
-  </div>
-  <div class="sub-overlay" id="train-ov" onclick="closeDet('train-ov',event)">
-    <div class="det-box">
-      <button class="det-close" onclick="closeDet('train-ov')">✕</button>
-      <h3 id="traind-t"></h3><p id="traind-d"></p><div class="stags" id="traind-tags"></div>
+    <div class="sub-content">
+      <div class="sub-hero">
+        <h2>المواد التدريبية</h2>
+        <p>أدلة المدربين، وكتيبات المشاركين، والأوراق العملية لبرامج التدريب.</p>
+      </div>
+      <div class="train-list" id="train-list"></div>
+    </div>
+    <div class="sub-overlay" id="train-ov" onclick="closeDet('train-ov', event)">
+      <div class="det-box">
+        <button class="det-close" type="button" onclick="closeDet('train-ov')" aria-label="إغلاق">إغلاق</button>
+        <h3 id="traind-t"></h3>
+        <p id="traind-d"></p>
+        <div class="stags" id="traind-tags"></div>
+      </div>
     </div>
   </div>
-</div>
-<script src="index.js"></script>
 
-
+  <script src="index.js"></script>
 </body>
 </html>
